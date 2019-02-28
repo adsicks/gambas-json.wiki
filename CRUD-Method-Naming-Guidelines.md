@@ -9,21 +9,32 @@ These naming guidelines should be used for all objects:
 
 # Creation Methods
 **Create** – Creates an empty instance of an entity. Paramount to the **New** keyword in OOP.
-**Add** – Adds an existing entity to the recordset at a given location. e.g., Add(key, value)
-**Append** – Adds an existing entity to the end of a recordset
-**Replicate** – Creates a copy of the entire object into another object
+
+**Add** – Adds an existing entity to the recordset at a given location. e.g., Add(key, value).
+
+**Append** – Adds an existing entity to the end of a recordset.
+
+**Replicate** – Creates a copy of the entire object into another object.
+
 # Read Methods
-**Browse** – Returns all records from the top level
-**Read** – Returns a named value
-**View **– Returns the names of a subtree without the value
+**Browse** – Returns all records from the top level.
+
+**Read** – Returns a named value.
+
+**View **– Returns the names of a subtree without the value.
 
 # Update Methods
 
 **Edit** – Changes the data in a given record.
-**Update** – Commits the current edits to the object
+
+**Update** – Commits the current edits to the object.
+
 **Process** – Uses procedural logic to edit the contents of zero or more records.
 
 # Delete Methods
+
 **Delete** – Deletes the reference to the record from the hash table. Usually has an **Undelete** method and mechanism, but maybe not always.
+
 **Remove** – Removes the record from the object and moves the copy to another location. Tantamount to a cut to the clipboard.
+
 **Destroy** – Deletes all references and data associated with the record. Not recoverable as Delete might be.
