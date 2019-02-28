@@ -21,7 +21,7 @@ These naming guidelines should be used for all objects:
 
 **Read** – Returns a named value.
 
-**View **– Returns the names of a subtree without the value.
+**View ** – Returns the names of a subtree without the value.
 
 # Update Methods
 
