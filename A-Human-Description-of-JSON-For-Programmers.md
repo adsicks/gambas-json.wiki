@@ -29,3 +29,5 @@ Strings are enclosed in double quotes < “ >.
 
 ### Whitespace
 Valid whitespace are horizontal tab, line feed, carriage return, space characters – 0009h, 000ah, 000dh, 0020h respectively and the first three are escaped as \t \n \r.
+
+[Source](https://json.org)
