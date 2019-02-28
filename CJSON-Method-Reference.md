@@ -27,3 +27,20 @@ Accepts a Key value as an arguments and returns the JSON name of that key. If it
   _Priority 4_
 *   Return 0 for success. Returns Error codes in the Future.
 
+## parse
+### Public Function parse(vBuffer As Variant, pParent As String, Optional pName As String) As Integer
+
+#### Parameters
+
+vBuffer -- JSON data. Generally the results of a call to JSON.decode but this function calls itself recursively. 
+
+pParent -- The Key of the Array or Object that contains this chunk of JSON.
+
+pName -- Optional. The Name of the Object or Array that contains this chunk of JSON.
+
+#### Functionality
+
+Populates the internal collection with data parsed from the passed in variant buffer. The passed in variant is not raw JSON but JSON that has been decoded by a call to JSON.decode. This function detects which of the JSON data types is contained by the passed in variant. If the buffer is an object or array it adds a token identifier to the collection and recursively calls itself. Once the data is parsed down to a value, the name and value pair are added to the collection. 
+
+#### Return Values
+Returns the JSType detected in the root of the current chunk.
