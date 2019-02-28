@@ -1,1 +1,2 @@
-Welcome to the gambas-json wiki!
+[Human Description of JSON](https://github.com/adsicks/gambas-json/wiki/A-Human-Description-of-JSON-For-Programmers)
+
