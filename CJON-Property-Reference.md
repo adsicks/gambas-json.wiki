@@ -1,4 +1,4 @@
-Please document all Properties and proposed properties for the CJSON class on this page.
+Please document all Properties and proposed properties for the CJSON class on this page. Priority levels are 1 being important and 5 being low.
 
 # Read Only Properties
 
@@ -49,6 +49,8 @@ Returns the default value or root document. Will return null, a boolean, a numbe
 
 ## Debug
 ### Property {Debug} As Integer
+
+_Non functional. Priority 4_
 
 Sets debugging level with 0 being production. Debugging levels to be described in the enum.
 
