@@ -1,7 +1,7 @@
 # Background
 **CRUD** refers to the four basic functions of persistent storage. It also describes the basic functions used to interact with an object representing such data. This term has resurfaced with the popularity of **RESTful API’s** and describe the basic functionality of such API’s and their relationship to the underlying data.
 
-Self-documenting code allows programmers to focus their creativity on designing good logical structures without creating ambiguity in the palate of tools available in a given context. Precision in naming class methods is important to this process. Using the **CRUD** framework as a guide, here are some precise definitions of various words commonly used to name classes and their definitions. This will demonstrate the subtle differences between how programmers interpret these names and what they expect these methods to do. 
+Self-documenting code allows programmers to focus their creativity on designing good logical structures without creating ambiguity in the palate of tools available in a given context. Precision in naming class methods is important to this process. Using the **CRUD** framework as a guide, here are some precise definitions of various words commonly used to name classes. This will demonstrate the subtle differences between how programmers interpret these names and what they expect these methods to do. 
 These naming guidelines should be used for all objects:
 * Storage layer
 * Representational layer
