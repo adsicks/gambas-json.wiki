@@ -12,11 +12,11 @@ These naming guidelines should be used for all objects:
 # Creation Methods
 **Create** – Creates an empty instance of an entity. Paramount to the **New** keyword in OOP.
 
-**Add** – Adds an existing entity to the recordset. Takes parameters such that it can insert at a given point or append to the end.
+**Add** – Adds an existing entity to the recordset. Takes parameters such that it can insert at a given point or append to the end. e.g., add(key, value, _Optional_ parent).
 
-**Insert** -  Inserts an existing entity to a given location. e.g., Add(key, value).
+**Insert** -  Inserts an existing entity to a given location. e.g., Insert(key, value, parent).
 
-**Append** – Adds an existing entity to the end of a recordset.
+**Append** – Adds an existing entity to the end of a recordset. e.g., Append(key, value).
 
 **Replicate** – Creates a copy of the entire object into another object.
 
