@@ -10,6 +10,8 @@ These naming guidelines should be used for all objects:
 * GUI/UI layer.
 
 # Creation Methods
+**New** – Creates an empty document that can accept entities.
+
 **Create** – Creates an empty instance of an entity. Paramount to the **New** keyword in OOP.
 
 **Add** – Adds an existing entity to the recordset. Takes parameters such that it can insert at a given point or append to the end. e.g., add(key, value, _Optional_ parent).
