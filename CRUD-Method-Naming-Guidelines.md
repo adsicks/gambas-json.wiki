@@ -14,7 +14,7 @@ These naming guidelines should be used for all objects:
 
 **Add** – Adds an existing entity to the recordset. Takes parameters such that it can insert at a given point or append to the end. e.g., add(key, value, _Optional_ parent).
 
-**Insert** -  Inserts an existing entity to a given location. e.g., Insert(key, value, parent).
+**Insert** – Inserts an existing entity to a given location. e.g., Insert(key, value, parent).
 
 **Append** – Adds an existing entity to the end of a recordset. e.g., Append(key, value).
 
