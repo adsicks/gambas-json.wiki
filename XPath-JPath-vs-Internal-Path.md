@@ -4,7 +4,7 @@
 |current| . | @ | .|
 |child | / | . or [] | / or /[] |
 |parent| .. | n/a | .. |
-|recursive descent | // | .. | $/* |
+|recursive descent | // | .. | /*/ |
 |subscript operator| [] | [] | [] |
 | union operator | \| | [,] | &+ |
 |array slice operator| n/a| [start\: end\: step] | [\<start\>-\<end\>]|
