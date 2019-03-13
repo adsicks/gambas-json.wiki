@@ -8,5 +8,5 @@
 |subscript operator| [] | [] | [] |
 | union operator | \| | [,] | &+ |
 |array slice operator| n/a| [start\: end\: step] | [\<start\>-\<end\>]|
-|script| [] | ?() | @<cmd> |
+|script| [] | ?() | @\<cmd\> |
 
