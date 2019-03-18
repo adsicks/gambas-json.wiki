@@ -36,4 +36,4 @@ Sample XPath/JSONPath [file.](https://github.com/adsicks/gambas-json/blob/master
 
 # Results
 
-The Result is a collection with the ZPath as the key and the value as the value. Similar to combining res1 and res2 in the JPath example into a single associative array.
+The Result is a collection with the ZPath as the key and the value as the value. Similar to combining res1 and res2 in the JSONPath example into a single associative array.
