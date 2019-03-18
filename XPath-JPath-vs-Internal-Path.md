@@ -1,5 +1,7 @@
 JSONPath is described [here.](https://goessner.net/articles/JsonPath/) The gambas-json application will accept XPath, JSONPath, or ZPath formats. The format can be set with an Object Property and a flag. 
 
+# Tokens 
+
 |Element| XPath | JSONPath | ZPath |
 |-------|-------|-------|----------|
 | root  | /     |   $ | $ |
@@ -15,6 +17,7 @@ JSONPath is described [here.](https://goessner.net/articles/JsonPath/) The gamba
 
 Sample XPath/JSONPath [file.](https://github.com/adsicks/gambas-json/blob/master/json-test/JSONPath.json)
 
+# Examples
 
 |XPath	|JSONPath|ZPath	|Result|
 |------|--------|------|------|
