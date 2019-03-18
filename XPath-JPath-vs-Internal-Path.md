@@ -13,7 +13,7 @@ JSONPath is described [here.](https://goessner.net/articles/JsonPath/) The gamba
 |script| [] | ?() | @\<cmd\> |
 
 
-Results from sample XPath/JSONPath [file.](https://github.com/adsicks/gambas-json/blob/master/json-test/JSONPath.json)
+Sample XPath/JSONPath [file.](https://github.com/adsicks/gambas-json/blob/master/json-test/JSONPath.json)
 
 
 |XPath	|JSONPath|ZPath	|Result|
@@ -30,3 +30,7 @@ Results from sample XPath/JSONPath [file.](https://github.com/adsicks/gambas-jso
 |//book[isbn]	|$..book[?(@.isbn)]| $/*/book[*]@where(./isbn!=null)|	filter all books with isbn number|
 //book[price<10]	|$..book[?(@.price<10)]| $/*/book[*]@where(./price<10)|	filter all books cheaper than 10|
 |//*	|$..*	| $/*/| all Elements in XML document. All members of JSON structure.|
+
+# Results
+
+The Result is a collection with the ZPath as the key and the value as the value. Similar to combining res1 and res2 in the JPath example into a single associative array.
